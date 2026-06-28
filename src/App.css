@@ -1,0 +1,100 @@
+
+* {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+  padding: 0px;
+}
+
+main {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #d2691e 0%, #a0522d 100%);
+  padding: 100px 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  padding: 40px;
+  background-color: rgb(242, 171, 113);
+  border-radius: 20px;
+  width: 100%;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+
+.select-wrapper {
+  position: relative;
+  width: 60%;
+  margin-left: 20%;
+  margin-bottom: 40px;
+}
+
+
+.select-wrapper::after {
+  content: "▼";
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  color: white;
+  pointer-events: none;
+  font-size: 0.8rem;
+}
+
+.modern-select {
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.modern-select:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.modern-select:focus {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: white;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.2);
+}
+
+
+.modern-select option {
+  color: #333; 
+  background: white;
+}
+
+.technologies{
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+
+@media (max-width: 768px) {
+  main {
+    padding: 20px;
+  }
+}
